@@ -616,3 +616,11 @@ https://img.shields.io/badge/Hugging%20Face-Model-yellow
 https://img.shields.io/badge/Discord-Community-blue
 
 </div>
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. TECHNICAL SPECIFICATION`
+2. `2. COMPLETE PROJECT PACKAGE`
+3. `3. WHITEPAPER`
